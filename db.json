@@ -1,0 +1,11 @@
+{
+    "books": [
+        {
+            "id": 1,
+            "nombre": "cien años de soledad",
+            "autor": "Gabriel Garcia Marquez",
+            "año": 1911,
+            "precio": 30000
+        }
+    ]
+}
